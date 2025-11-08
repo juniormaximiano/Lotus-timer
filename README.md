@@ -9,8 +9,8 @@
  <a href="#sobre-o-projeto">Sobre</a> •
  <a href="#funcionalidades">Funcionalidades</a> • 
  <a href="#tecnologias-utilizadas">Tecnologias</a> • 
+  <a href="#autor">Autor</a>
  <a href="#como-executar-o-projeto">Como executar</a> • 
- <a href="#autor">Autor</a>
 </p>
 
 <p align="center">
@@ -21,6 +21,8 @@
 ## Sobre o projeto
 
 O **Lotus-Timer** é uma aplicação web focada na aplicação do **método Pomodoro**, uma técnica de gerenciamento de tempo que divide o trabalho em intervalos focados (geralmente 25 minutos) seguidos por curtos períodos de descanso.
+
+🔗 [Acesse o projeto aqui](https://lotus-timer.vercel.app/)
 
 ---
 
@@ -55,6 +57,18 @@ O projeto foi construído utilizando a seguinte stack:
 * `LocalStorage` para persistência de dados (histórico)
 
 ---
+## Autor
+
+Desenvolvido por **Junior Maximiano**
+
+<p align="center">
+  <a href="https://github.com/juniormaximiano">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/adeilson-maximiano-junior/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
 
 ## Como executar o projeto
 
@@ -76,18 +90,4 @@ $ npm run dev
 # ou
 $ yarn dev
 
----
-
-## Autor
-
-Desenvolvido por **Junior Maximiano**
-
-<p align="center">
-  <a href="https://github.com/juniormaximiano">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/adeilson-maximiano-junior/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
 
